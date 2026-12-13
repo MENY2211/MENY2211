@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:00a020&height=180&section=header&text=Jose%20%C2%B7%20MENY2211&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Android%20%C2%B7%20Python%20%C2%B7%20Ciberseguridad&descAlignY=58&descSize=16" width="100%"/>
+<p align="center">
+  <img src="./banner.png" width="100%"/>
+</p>
 
 ### 🧑‍💻 Sobre mí
 
@@ -22,13 +24,6 @@ jose = {
     },
 }
 ```
-
-### 📫 Contacto
-
-<p>
-  <a href="mailto:perezancerof@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://github.com/MENY2211"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
 
 ### 🛠️ Stack
 
@@ -73,12 +68,6 @@ jose = {
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=MENY2211&theme=github-dark-blue&hide_border=true" />
-</p>
-
-### 🏆 Trofeos
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=MENY2211&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&row=1" />
 </p>
 
 <p align="center">
