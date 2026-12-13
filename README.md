@@ -3,53 +3,55 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Estudiante-Desarrollador_junior-00a020?style=flat-square&labelColor=30363d"/>
-  <img src="https://img.shields.io/badge/Enfoque-Android_·_Python-00a020?style=flat-square&labelColor=30363d"/>
-  <img src="https://img.shields.io/badge/Interés-Ciberseguridad-00a020?style=flat-square&labelColor=30363d"/>
+  <img src="https://img.shields.io/badge/Computer_Systems-Engineer-00a020?style=flat-square&labelColor=30363d"/>
+  <img src="https://img.shields.io/badge/Focus-Cybersecurity-00a020?style=flat-square&labelColor=30363d"/>
+  <img src="https://img.shields.io/badge/Also-Android_·_Python-00a020?style=flat-square&labelColor=30363d"/>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MENY2211?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositorios-00a020?style=flat-square&logo=github&logoColor=white&labelColor=30363d"/></a>
-  <a href="mailto:perezancerof@gmail.com"><img src="https://img.shields.io/badge/Email-Contacto-00a020?style=flat-square&logo=gmail&logoColor=white&labelColor=30363d"/></a>
+  <a href="https://github.com/MENY2211?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-00a020?style=flat-square&logo=github&logoColor=white&labelColor=30363d"/></a>
+  <a href="mailto:perezancerof@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-00a020?style=flat-square&logo=gmail&logoColor=white&labelColor=30363d"/></a>
 </p>
 
-## 👋 Sobre mí
+## 👋 About Me
 
-Soy **Jose**, estudiante y desarrollador junior de **Villahermosa, Tabasco, México**.
+I'm **Jose**, a **Computer Systems Engineer** from **Villahermosa, Tabasco, Mexico**.
 
-Me gusta hacer apps Android con Kotlin y herramientas en Python, y en mis ratos libres practico ciberseguridad en laboratorios de pentesting. Ahora mismo estoy trabajando en **ubiKT** para el hackathon de AWS y en un **transpilador de R a Python** para la escuela.
+My main focus is **cybersecurity**. I spend most of my time in pentesting labs, working on recon, web security and network analysis, and learning how systems break so I can understand how to protect them.
 
-También estoy aprendiendo **C++** y **Rust**, y uso **CachyOS con Hyprland** como sistema principal.
+I also build things: Android apps with **Kotlin**, tools and scripts with **Python**, and lately I'm learning **C++** and **Rust**. My daily driver is **CachyOS with Hyprland**.
+
+## 🔐 Cybersecurity
+
+<img src="https://skillicons.dev/icons?i=linux,arch,bash,python" />
+
+**Tools:** `Kali Linux` · `Nmap` · `Wireshark` · `Burp Suite`
+**Areas:** `Pentesting` · `Web Security (OWASP Top 10)` · `Networking (TCP/IP)` · `Recon`
 
 ## 🛠️ Tech Stack
 
-### Lenguajes
+### Languages
 
-<img src="https://skillicons.dev/icons?i=kotlin,python,cpp,rust,js,html,css,mysql" />
+<img src="https://skillicons.dev/icons?i=python,kotlin,cpp,rust,js,html,css,mysql" />
 
-**Programación:** `Kotlin` · `Python` · `C++` · `Rust` · `JavaScript`
-**Web y datos:** `HTML5` · `CSS3` · `MySQL`
+**Programming:** `Python` · `Kotlin` · `C++` · `Rust` · `JavaScript`
+**Web & Data:** `HTML5` · `CSS3` · `MySQL`
 
-### Herramientas
+### Tools
 
-<img src="https://skillicons.dev/icons?i=androidstudio,git,github,linux,arch,bash,aws,latex" />
+<img src="https://skillicons.dev/icons?i=git,github,androidstudio,aws,latex" />
 
-**Desarrollo:** `Android Studio` · `Zed` · `Kiro` · `Git` · `GitHub`
-**Sistema:** `CachyOS` · `Hyprland` · `kitty` · `zsh` · `LaTeX`
-**Nube:** `AWS Lambda` · `AWS SAM`
+**Development:** `Git` · `GitHub` · `Android Studio` · `Zed` · `Kiro`
+**System:** `CachyOS` · `Hyprland` · `kitty` · `zsh` · `LaTeX`
 
-### Ciberseguridad
+## 📂 Projects
 
-`Kali Linux` · `Wireshark` · `Burp Suite` · `Nmap`
-
-## 📂 Proyectos
-
-| | Proyecto | Qué es |
+| | Project | Description |
 |---|---|---|
-| ☁️ | [ubiKT](https://github.com/MENY2211/ubiKT) | Proyecto para el hackathon de AWS (Python + Lambda) |
-| 🔁 | [Transpilador_R_a_Python](https://github.com/MENY2211/Transpilador_R_a_Python) | Analizador léxico y semántico que traduce R a Python |
-| 🌿 | [herbolaria_tabaso_final](https://github.com/MENY2211/herbolaria_tabaso_final) | App Android sobre plantas medicinales de Tabasco |
-| 🗄️ | [Programacion-en-base-de-datos](https://github.com/MENY2211/Programacion-en-base-de-datos) | Prácticas de SQL |
+| ☁️ | [ubiKT](https://github.com/MENY2211/ubiKT) | AWS hackathon project (Python + Lambda) |
+| 🔁 | [Transpilador_R_a_Python](https://github.com/MENY2211/Transpilador_R_a_Python) | Lexical and semantic analyzer that translates R code to Python |
+| 🌿 | [herbolaria_tabaso_final](https://github.com/MENY2211/herbolaria_tabaso_final) | Android app about medicinal plants from Tabasco |
+| 🗄️ | [Programacion-en-base-de-datos](https://github.com/MENY2211/Programacion-en-base-de-datos) | SQL and database programming practice |
 
 ## 📊 GitHub
 
